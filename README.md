@@ -1,41 +1,51 @@
 # Hi, I'm Unathi 👋
 
-I'm a BSc Computer Science and Statistics student at the **University of the Western Cape**, working toward a career in **software engineering or data engineering**. I expect to graduate in **2027**.
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&pause=1000&color=36BCF7&width=760&lines=Code%2C+data+%26+curiosity;Building+things+and+learning+as+I+go;Python+%7C+Java+%7C+SQL;Guitar+in+hand%2C+ideas+in+progress)](https://git.io/typing-svg)
 
-I enjoy building practical applications, working with data, and understanding how the systems behind them fit together.
+Computer Science & Statistics student at **UWC** 🇿🇦
+Interested in **software engineering, data engineering**, and turning ideas into things that work. This is where I build, experiment, and share what I'm learning.
 
-## What I'm building
+## 🛠️ My toolbox
 
-### [Finme AI](https://github.com/Unathi07/finme)
-I'm building a personal finance application for South African users with a teammate. The project is helping me gain experience with backend APIs, relational databases, frontend development, testing, and collaborating through GitHub pull requests.
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
-The project uses **Python, FastAPI, SQLAlchemy, Alembic, PostgreSQL, React, and TypeScript**, with **Docker Compose and GitHub Actions** supporting development and checks.
+## 🚀 On my workbench
 
-A feature I want to build next is a bank statement import pipeline that extracts transactions, validates and categorises them, and loads income and expenses into the application.
+### 💸 [Finme AI](https://github.com/Unathi07/finme)
+A personal finance app for South African users that I'm building with a teammate. Working across APIs, databases, the frontend, and tests—and learning plenty along the way.
 
-## Skills and tools
+![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 
-- **Programming:** Python, Java, JavaScript
-- **Foundations:** object-oriented programming, statistics, Linux, and networking
-- **Version control:** Git and GitHub
-- **Developing through Finme:** APIs, PostgreSQL, database migrations, React, TypeScript, and automated testing
+**An idea I'm exploring:** a bank statement pipeline that extracts, validates, and categorises transactions before loading them into the app.
 
-## Currently learning
+### 🧩 [Problem-solving practice](https://github.com/Unathi07/neetcode-submissions)
+Practising Python algorithms and SQL, one problem at a time.
 
-- **SQL:** joins, aggregations, subqueries, and working with relational data
-- **Data engineering:** building toward practical data ingestion and transformation pipelines
-- **Problem solving:** practising data structures and algorithms in Python
-- **AI-assisted development:** using AI tools while checking, understanding, and testing the output
+## 🌱 Currently exploring
 
-## Learning and achievements
+- SQL and relational databases
+- Data ingestion and transformation pipelines
+- Backend development, testing, and better project structure
+- Using AI tools thoughtfully while understanding and checking the code
 
-- Completed **OpenAI Academy AI Foundations**, passed the assessment, and earned the digital badge.
-- My team placed **second in the University Cup**.
+## ⚡ A little more about me
 
-## Opportunities
+- 🎓 Studying Computer Science and Statistics; expected graduation **2027**
+- 🏆 My team placed **second in the University Cup**
+- 🤖 Completed **OpenAI Academy AI Foundations** and earned the digital badge
+- 🎸 Away from the keyboard, I play guitar and write songs
 
-I'm interested in **student internships, vacation work, and future graduate opportunities** in software development and data engineering, especially in **Cape Town and Johannesburg**.
+## 💬 Say hi
 
-Outside of tech, I play guitar and write songs.
+Always happy to talk code, data, music, or an interesting project.
 
-[Email me](mailto:unathi.makhubela7@gmail.com) · [Explore my repositories](https://github.com/Unathi07?tab=repositories)
+[![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:unathi.makhubela7@gmail.com)
+[![Repositories](https://img.shields.io/badge/Explore_my_projects-8B5CF6?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Unathi07?tab=repositories)
